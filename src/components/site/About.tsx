@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { heart, hobbies, letter, stats } from "@/content/about";
+import { heart, hobbies, letter, letterMark, stats } from "@/content/about";
 import { ease, inView, list, springPop } from "@/lib/motion";
 import { Counter } from "@/components/ui/Counter";
 import { SectionHead } from "@/components/ui/SectionHead";
@@ -32,7 +32,7 @@ export function About() {
             />
             <div className="relative space-y-4 p-7 font-hand text-[22px] leading-[1.35] text-ink md:p-10 md:text-[25px]">
               {letter.map((p, i) => (
-                <p key={i}>{i === 1 ? <Highlight text={p} mark="only backend engineer" /> : p}</p>
+                <p key={i}>{i === 1 ? <Highlight text={p} mark={letterMark} /> : p}</p>
               ))}
               <div className="flex items-end justify-between pt-2">
                 <span className="font-sign text-[30px] text-accent sm:text-[34px]">Sandhoshsivan</span>
@@ -63,7 +63,7 @@ export function About() {
                 </motion.li>
               ))}
             </motion.ul>
-            <p className="mt-3 font-hand text-[19px] text-ink-2">for Adeeb Group, Abu Dhabi ↑</p>
+            <p className="mt-3 font-hand text-[19px] text-ink-2">for a client in Abu Dhabi ↑</p>
           </div>
         </div>
 

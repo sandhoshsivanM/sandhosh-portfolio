@@ -204,8 +204,8 @@ export function Hero() {
         animate={ready ? { opacity: 1, y: 0 } : undefined}
         transition={{ duration: 0.5, ease, delay: 1.85 }}
       >
-        <a href="#work" className="btn btn-ink col-span-2">
-          See what I built <span aria-hidden>→</span>
+        <a href="#experience" className="btn btn-ink col-span-2">
+          See my experience <span aria-hidden>→</span>
         </a>
         <a href={profile.links.resume} className="btn btn-ghost" download>
           Get my resume

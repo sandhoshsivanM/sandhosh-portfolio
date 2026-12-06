@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { aiTools, certificates, integration, toolbox } from "@/content/toolbox";
+import { aiTools, integration, toolbox } from "@/content/toolbox";
 import { ease, springPop } from "@/lib/motion";
 import { SectionHead } from "@/components/ui/SectionHead";
 
@@ -9,7 +9,7 @@ export function Toolbox() {
   return (
     <section id="toolbox" className="scroll-mt-16 py-12 sm:py-16 md:py-24 lg:py-[120px]">
       <div className="container-page">
-        <SectionHead eyebrow="Toolbox" title="Grouped by what they're for." paper="/assets/paper/torn-blue-grid-sm.webp" />
+        <SectionHead eyebrow="Skills" title="My toolbox, grouped by use." paper="/assets/paper/torn-blue-grid-sm.webp" />
         <ul className="grid auto-rows-fr grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-5 sm:gap-y-12 lg:grid-cols-4">
           {toolbox.map((b, i) => (
             <motion.li
@@ -58,7 +58,7 @@ export function Toolbox() {
             </div>
             <div>
               <h3 className="font-display text-[18px] font-bold">My AI pair-programmers</h3>
-              <p className="text-[15px] text-ink-2">Claude, Cursor and Copilot. I review every line they write.</p>
+              <p className="text-[15px] text-ink-2">Claude, Cursor and Copilot speed me up. I review every line they write.</p>
             </div>
           </div>
           <div className="card flex flex-col gap-4 p-6 sm:flex-row sm:items-center">
@@ -78,13 +78,6 @@ export function Toolbox() {
           </div>
         </div>
 
-        <ul className="mt-6 flex flex-wrap gap-2">
-          {certificates.map((c) => (
-            <li key={c} className="chip">
-              <span className="text-success">✓</span> {c}
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );
