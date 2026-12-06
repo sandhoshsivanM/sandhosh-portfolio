@@ -31,6 +31,20 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: profile.seo.title, description: profile.seo.description },
 };
 
+// Structured data so search engines can show the role, skills and profiles.
+const personLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  jobTitle: profile.role,
+  url: siteUrl.href,
+  email: `mailto:${profile.email}`,
+  address: { "@type": "PostalAddress", addressLocality: "Coimbatore", addressRegion: "Tamil Nadu", addressCountry: "IN" },
+  alumniOf: { "@type": "CollegeOrUniversity", name: "Rathinam Technical Campus, Anna University" },
+  knowsAbout: profile.keywords,
+  sameAs: [profile.links.linkedin, profile.links.github, profile.links.leetcode],
+};
+
 export const viewport: Viewport = { themeColor: "#f4f2ec" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -38,6 +52,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={fonts} suppressHydrationWarning>
       <head>
+        {/* "<" is escaped so the JSON can never close the script tag early. */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd).replace(/</g, "\\u003c") }} />
         <script dangerouslySetInnerHTML={{ __html: loaderBootScript }} />
         <link rel="preload" as="image" href="/assets/avatar/head.webp" />
         <noscript>

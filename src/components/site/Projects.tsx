@@ -10,7 +10,7 @@ export function Projects() {
   return (
     <section id="projects" className="scroll-mt-16 py-12 sm:py-16 md:py-24 lg:py-[120px]">
       <div className="container-page">
-        <SectionHead eyebrow="After hours" title="Things I build for fun." paper="/assets/paper/torn-purple-sm.webp" />
+        <SectionHead eyebrow="Projects" title="Products I built on my own." paper="/assets/paper/torn-purple-sm.webp" />
         <ul className="grid auto-rows-fr gap-8 lg:grid-cols-2">
           {projects.map((p, i) => (
             <motion.li
