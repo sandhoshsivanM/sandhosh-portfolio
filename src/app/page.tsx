@@ -2,7 +2,9 @@ import { About } from "@/components/site/About";
 import { CaseNotes } from "@/components/site/CaseNotes";
 import { Nav, ScrollProgress } from "@/components/site/Chrome";
 import { Contact } from "@/components/site/Contact";
+import { Credentials } from "@/components/site/Credentials";
 import { ErpModules } from "@/components/site/ErpModules";
+import { Experience } from "@/components/site/Experience";
 import { Footer } from "@/components/site/Footer";
 import { GameDream } from "@/components/site/GameDream";
 import { Hero } from "@/components/site/Hero";
@@ -20,12 +22,14 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <GameDream />
+        <Experience />
         <ErpModules />
         <CaseNotes />
         <Projects />
-        <Journey />
+        <GameDream />
         <Toolbox />
+        <Credentials />
+        <Journey />
         <Contact />
       </main>
       <Footer />

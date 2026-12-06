@@ -13,7 +13,7 @@ export function CaseNotes() {
   return (
     <section id="notes" className="scroll-mt-16 py-12 sm:py-16 md:py-24 lg:py-[120px]">
       <div className="container-page">
-        <SectionHead eyebrow="Case notes" title="Hard problems, solved." lead="Big result first. Then what went wrong, what I did, and the exact stack if you want it." paper="/assets/paper/torn-orange-sm.webp" />
+        <SectionHead eyebrow="Key achievements" title="Production problems, solved." lead="The result first, then the problem, what I did and the stack behind it." paper="/assets/paper/torn-orange-sm.webp" />
         <p className="mb-1 font-hand text-[19px] text-ink-2 md:hidden">Swipe for more →</p>
         <ul ref={list} aria-label="Case notes" className="grid auto-rows-fr gap-6 md:grid-cols-2 max-md:-mx-4 max-md:flex max-md:snap-x max-md:snap-mandatory max-md:gap-5 max-md:overflow-x-auto max-md:px-4 max-md:pb-5 max-md:pt-7 max-md:[scrollbar-width:none] max-md:[&::-webkit-scrollbar]:hidden" style={{ perspective: 1200 }}>
           {caseNotes.map((n, i) => (

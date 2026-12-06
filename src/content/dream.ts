@@ -1,8 +1,8 @@
 export const dream = {
   headline: ["By day I build ERPs.", "By night I build worlds."],
-  rookie: "Rookie game developer · one game shipped",
+  rookie: "C# side project · one game shipped",
   game: "Sun of Elegance",
-  card: "My first game: a 2D platformer I built from scratch. I'm still a rookie, but I wrote the physics, the controls and the sound myself.",
+  card: "A 2D platformer built from scratch in C# and MonoGame: my own physics, controls and procedural audio, covered by 42 unit tests and CI on 3 platforms.",
   // Quick-read stats on the cartridge label; all of these are also in `hood`.
   stats: [
     { k: "Engine", v: "MonoGame" },
@@ -17,6 +17,5 @@ export const dream = {
     { label: "Join a game studio", done: false },
   ],
   // The games that made me want to make games.
-  // TODO: two more titles from Sandhoshsivan (GTA and Ori and the Blind Forest removed at his request).
   played: ["Assassin's Creed", "Red Dead Redemption", "Ori and the Will of the Wisps"],
 };

@@ -16,13 +16,13 @@ export function ErpModules() {
     <section id="work" className="scroll-mt-16 py-12 sm:py-16 md:py-24 lg:py-[120px]">
       <div className="container-page">
         <SectionHead
-          eyebrow="What I built"
-          title="One ERP, six worlds."
-          lead="HR, buying, money, buildings, safety and paperwork for a 2,000-person company. I built the backend for all of it."
+          eyebrow="ERP work"
+          title="One ERP, 28 modules."
+          lead="The six biggest areas of the ERP backend I build for a 2,000+ employee client: HR, procurement, finance, facilities, safety and document OCR."
           paper="/assets/paper/torn-blue-grid-sm.webp"
         />
         {/* phones: swipe sideways through the six cards; tablets/desktop: grid */}
-        <p className="mb-1 font-hand text-[19px] text-ink-2 md:hidden">Swipe through the six worlds →</p>
+        <p className="mb-1 font-hand text-[19px] text-ink-2 md:hidden">Swipe through the modules →</p>
         <ul ref={list} aria-label="ERP modules" className="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3 max-md:-mx-4 max-md:flex max-md:snap-x max-md:snap-mandatory max-md:gap-5 max-md:overflow-x-auto max-md:px-4 max-md:pb-5 max-md:pt-7 max-md:[scrollbar-width:none] max-md:[&::-webkit-scrollbar]:hidden">
           {erpModules.map((m, i) => (
             <motion.li

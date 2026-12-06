@@ -5,21 +5,24 @@ import { useEffect, useState } from "react";
 
 const NAV = [
   { id: "about", label: "About" },
-  { id: "dream", label: "Dream" },
-  { id: "work", label: "Work" },
-  { id: "notes", label: "Notes" },
+  { id: "experience", label: "Experience" },
+  { id: "notes", label: "Achievements" },
+  { id: "projects", label: "Projects" },
+  { id: "toolbox", label: "Skills" },
   { id: "contact", label: "Contact" },
 ];
 
 // The phone menu has room for every section.
 const MENU = [
   { id: "about", label: "About" },
-  { id: "dream", label: "The dream" },
-  { id: "work", label: "Work" },
-  { id: "notes", label: "Case notes" },
+  { id: "experience", label: "Experience" },
+  { id: "work", label: "ERP work" },
+  { id: "notes", label: "Achievements" },
   { id: "projects", label: "Projects" },
+  { id: "dream", label: "Games" },
+  { id: "toolbox", label: "Skills" },
+  { id: "credentials", label: "Education" },
   { id: "journey", label: "Journey" },
-  { id: "toolbox", label: "Toolbox" },
   { id: "contact", label: "Contact" },
 ];
 

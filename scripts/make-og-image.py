@@ -104,14 +104,14 @@ ImageDraw.Draw(sig).text((10, 10), "Sandhoshsivan", font=font("MrDafoe-400", 100
 sig = sig.rotate(6, resample=Image.BICUBIC, expand=True)
 im.alpha_composite(sig, (bx - 18, by - 150))
 
-d.text((bx, 478), "I build the backend a 2,000-person company runs on.", font=font("BricolageGrotesque-700", 31), fill=INK)
-d.text((bx, 524), ".NET developer by day. Rookie game maker by night.", font=font("Caveat-700", 32), fill=(94, 89, 80))
+d.text((bx, 478), "Backend APIs for a 2,000+ employee company's ERP.", font=font("BricolageGrotesque-700", 31), fill=INK)
+d.text((bx, 524), "C#, ASP.NET Core, SQL Server, RabbitMQ, Redis, Azure", font=font("Caveat-700", 32), fill=(94, 89, 80))
 
 # ticker strip
 d.rectangle([0, H - 42, W, H], fill=(255, 197, 61))
 d.line([(0, H - 42), (W, H - 42)], fill=INK, width=3)
 tf = font("BricolageGrotesque-700", 18)
-items = ["SANDHOSHSIVAN M", ".NET BACKEND DEVELOPER", "COIMBATORE, INDIA", "OPEN TO NEW ROLES", "ROOKIE GAME DEVELOPER"]
+items = ["SANDHOSHSIVAN M", ".NET BACKEND DEVELOPER", "COIMBATORE, INDIA", "C# / ASP.NET CORE", "OPEN TO NEW ROLES"]
 x = 24
 for it in items * 2:
     d.text((x, H - 32), " ".join(it), font=tf, fill=INK)
